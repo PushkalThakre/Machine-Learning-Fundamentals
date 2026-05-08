@@ -1,0 +1,93 @@
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 1,
+   "id": "8eb05b13-52da-4e7d-8352-429111fdccbf",
+   "metadata": {},
+   "outputs": [
+    {
+     "data": {
+      "text/plain": [
+       "'\\n<!DOCTYPE html>\\n<html>\\n<head>\\n    <title>House Price Prediction</title>\\n</head>\\n\\n<body>\\n\\n<h2>House Price Prediction System</h2>\\n\\n<form action=\"/predict\" method=\"post\">\\n\\n    <input type=\"number\" name=\"area\"\\n           placeholder=\"Area in sqft\" required><br><br>\\n\\n    <input type=\"number\" name=\"bedrooms\"\\n           placeholder=\"Bedrooms\" required><br><br>\\n\\n    <input type=\"number\" name=\"bathrooms\"\\n           placeholder=\"Bathrooms\" required><br><br>\\n\\n    <input type=\"number\" name=\"age\"\\n           placeholder=\"Property Age\" required><br><br>\\n\\n    <input type=\"text\" name=\"location\"\\n           placeholder=\"Location\" required><br><br>\\n\\n    <input type=\"text\" name=\"property_type\"\\n           placeholder=\"Property Type\" required><br><br>\\n\\n    <button type=\"submit\">Predict Price</button>\\n\\n</form>\\n\\n<h3>{{ prediction_text }}</h3>\\n\\n</body>\\n</html>\\n'"
+      ]
+     },
+     "execution_count": 1,
+     "metadata": {},
+     "output_type": "execute_result"
+    }
+   ],
+   "source": [
+    "\"\"\"\n",
+    "<!DOCTYPE html>\n",
+    "<html>\n",
+    "<head>\n",
+    "    <title>House Price Prediction</title>\n",
+    "</head>\n",
+    "\n",
+    "<body>\n",
+    "\n",
+    "<h2>House Price Prediction System</h2>\n",
+    "\n",
+    "<form action=\"/predict\" method=\"post\">\n",
+    "\n",
+    "    <input type=\"number\" name=\"area\"\n",
+    "           placeholder=\"Area in sqft\" required><br><br>\n",
+    "\n",
+    "    <input type=\"number\" name=\"bedrooms\"\n",
+    "           placeholder=\"Bedrooms\" required><br><br>\n",
+    "\n",
+    "    <input type=\"number\" name=\"bathrooms\"\n",
+    "           placeholder=\"Bathrooms\" required><br><br>\n",
+    "\n",
+    "    <input type=\"number\" name=\"age\"\n",
+    "           placeholder=\"Property Age\" required><br><br>\n",
+    "\n",
+    "    <input type=\"text\" name=\"location\"\n",
+    "           placeholder=\"Location\" required><br><br>\n",
+    "\n",
+    "    <input type=\"text\" name=\"property_type\"\n",
+    "           placeholder=\"Property Type\" required><br><br>\n",
+    "\n",
+    "    <button type=\"submit\">Predict Price</button>\n",
+    "\n",
+    "</form>\n",
+    "\n",
+    "<h3>{{ prediction_text }}</h3>\n",
+    "\n",
+    "</body>\n",
+    "</html>\n",
+    "\"\"\""
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "25d5be3f-4539-4549-9a84-0ee6e6217f87",
+   "metadata": {},
+   "outputs": [],
+   "source": []
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python [conda env:base] *",
+   "language": "python",
+   "name": "conda-base-py"
+  },
+  "language_info": {
+   "codemirror_mode": {
+    "name": "ipython",
+    "version": 3
+   },
+   "file_extension": ".py",
+   "mimetype": "text/x-python",
+   "name": "python",
+   "nbconvert_exporter": "python",
+   "pygments_lexer": "ipython3",
+   "version": "3.12.7"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
